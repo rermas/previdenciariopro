@@ -10,7 +10,7 @@ let css = ler('assets/style.css');
 css = css.replace('url(fonts/atkinson-400.woff2)', 'url(data:font/woff2;base64,' + b64('assets/fonts/atkinson-400.woff2') + ')')
          .replace('url(fonts/atkinson-700.woff2)', 'url(data:font/woff2;base64,' + b64('assets/fonts/atkinson-700.woff2') + ')');
 
-const mods = ['cnis', 'direito', 'pensao', 'beneficios', 'idade', 'tempo'];
+const mods = ['cnis', 'direito', 'pensao', 'beneficios', 'idade', 'tempo', 'gfip'];
 const hoje = new Date().toISOString().slice(0, 10);
 const html = `<!doctype html>
 <html lang="pt-BR">
@@ -53,6 +53,17 @@ const html = `<!doctype html>
       <button class="btn" type="button" id="man-analisar">Analisar lançamentos</button>
     </div>
     <p class="msg" id="man-msg" role="status"></p>
+  </section>
+
+  <section id="gfip-painel" class="painel" aria-labelledby="gfip-titulo">
+    <h2 id="gfip-titulo" class="man-titulo">GFIP/eSocial: competências extemporâneas por empresa</h2>
+    <p class="texto">Envie o PDF "Consulta valores CI GFIP/eSocial/INSS" (pode ser mais de um). As competências aparecem separadas por CNPJ; se mais de uma empresa informou o mesmo mês, isso fica indicado.</p>
+    <label class="campo">PDF da consulta de GFIP
+      <input type="file" id="gfip-arquivo" accept="application/pdf,.pdf" multiple>
+    </label>
+    <label class="campo-check"><input type="checkbox" id="gfip-todas"> Mostrar todas as competências (desmarcado: só as extemporâneas)</label>
+    <p class="msg" id="gfip-msg" role="status"></p>
+    <div id="gfip-resultado" aria-live="polite"></div>
   </section>
 
   <div id="cnis-resultado" aria-live="polite"></div>

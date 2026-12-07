@@ -2145,7 +2145,7 @@
   var api = {
     analisar: analisar, interpretar: interpretar, dataDe: dataDe, valorDe: valorDe,
     alerta: alerta, erroEm: erroEm, limpaErro: limpaErro, gerarRelatorio: gerarRelatorio, formatarDuracao: formatarDuracao, formatarValor: formatarValor, minimoDe: minimoDe, duracaoCurta: duracaoCurta, agrupar: agrupar, rotuloMes: rotuloMes, mesDe: mesDe,
-    gerarTextoManual: gerarTextoManual, TIPOS_MANUAIS: TIPOS_MANUAIS, resumoEmTexto: resumoEmTexto, textoDaPagina: textoDaPagina, EXEMPLO: EXEMPLO, gerarExemplo: gerarExemplo,
+    lerPdf: lerPdf, gerarTextoManual: gerarTextoManual, TIPOS_MANUAIS: TIPOS_MANUAIS, resumoEmTexto: resumoEmTexto, textoDaPagina: textoDaPagina, EXEMPLO: EXEMPLO, gerarExemplo: gerarExemplo,
     el: el, sec: sec, tabela: tabela, ordemDe: ordemDe, dataDeOrd: dataDeOrd, rotuloData: rotuloData, ultimoDiaDoMes: ultimoDiaDoMes, ehRural: ehRural, INICIO_PBC: INICIO_PBC, INDICADORES: INDICADORES
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
